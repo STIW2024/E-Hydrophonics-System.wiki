@@ -1,23 +1,21 @@
 1	USE CASE: MAKE REGISTER (EHS_01)
 
- 
-
-
-
-
-
-
 1.1	 BRIEF DESCRIPTION
+
 This use case is initiated by the customer or seller. This use case will enable customer or seller to insert their personal information’s such as username, password, name, gender, email address, mobile number and home address in registration form in order to register and access into the system.
 
 1.2	 PRE-CONDITIONS
-	Customer or Seller is not a member of the system.
+
+Customer or Seller is not a member of the system.
 
 1.3	 CHARACTERISTIC OF ACTIVATION
- Event Driven (on customer’s or seller’s demand).
+
+Event Driven (on customer’s or seller’s demand).
 
 1.4	 FLOW OF EVENTS
+
 1.4.1	Basic Flow (EHS_01_01)
+
 •	This use case begins when customer or seller click ‘register button’ at Home Menu Screen.
 •	The system shall display a new registration form on the screen.
 •	Customer or Seller shall insert their personal information such as username, password, name, gender, email address, mobile number and home address in registration form. (A-1: Reset)
@@ -25,6 +23,7 @@ This use case is initiated by the customer or seller. This use case will enable 
 •	The system shall save customers or sellers inserted information into the system. (E-1: Invalid Info) (E-2: Incomplete Info)
 •	The system shall send confirmation link to customer’s or seller’s email address that they registered.
 •	Customer or Seller shall select and accept the confirmation link on their email site.
+
 1.4.2	Alternative Flow
 	 A-1: Reset. (EHS_01_02) 
 •	Customer or Seller can click ‘reset button’ in order to clear information that inserted in registration form.
