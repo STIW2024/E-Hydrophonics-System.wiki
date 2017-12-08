@@ -6,8 +6,11 @@
 
 **2.0 Problem Statement**
      (a)The website we refer lack of products and services.
+
      (b)The services are not fully covered around Malaysia.
+
      (c)Lack of e-commerce website that provide farming products in Malaysia.
+
      (d)Malaysia is not well known about hydroponic farming.
 
 **3.0 Objective**
