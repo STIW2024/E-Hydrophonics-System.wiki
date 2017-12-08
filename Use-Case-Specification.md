@@ -1,4 +1,4 @@
-1	USE CASE: MAKE REGISTER (EHS_01)
+# 1	USE CASE: MAKE REGISTER (EHS_01)
 
 1.1	 BRIEF DESCRIPTION
 
@@ -17,8 +17,11 @@ Event Driven (on customer’s or seller’s demand).
 1.4.1	Basic Flow (EHS_01_01)
 
 •	This use case begins when customer or seller click ‘register button’ at Home Menu Screen.
+
 •	The system shall display a new registration form on the screen.
+
 •	Customer or Seller shall insert their personal information such as username, password, name, gender, email address, mobile number and home address in registration form. (A-1: Reset)
+
 •	Customer or Seller shall click ‘submit button’ in order to confirm their registration process. (A-2: Cancel)
 •	The system shall save customers or sellers inserted information into the system. (E-1: Invalid Info) (E-2: Incomplete Info)
 •	The system shall send confirmation link to customer’s or seller’s email address that they registered.
