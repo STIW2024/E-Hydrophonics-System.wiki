@@ -81,7 +81,7 @@
 * Admin shall manage customer details.
 * Admin shall click ‘home button’ in order to go back to Main Menu Screen.
 * The system shall display back to Main Menu Screen.
-* Admin can click ‘delete button’ in order to delete a seller form the list of seller.
+* Admin can click ‘delete button’ in order to delete a seller/customer from the list of seller/customer.
 * The system shall delete that seller from seller list. 
 * Admin can click ‘update button’ in order to update seller details such as name, personal information and etc.
 * The system shall save sellers updates information into database. 
