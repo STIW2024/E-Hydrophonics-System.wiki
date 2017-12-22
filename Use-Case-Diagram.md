@@ -1,1 +1,1 @@
-![](E-Hydrophonics-System/Use_Case_Diagram.jpg)
+[[E-Hydrophonics-System/Use_Case_Diagram.jpg]]
