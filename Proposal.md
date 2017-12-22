@@ -24,7 +24,7 @@ allows the plant to get a complete nutrient without using soil. Therefore, our p
 **View Catalogue (EHS_A03)**
 * Customer can view hydroponics products under each respective category.  
 
-**Make Order (EHS_A04)**
+**Make Orders (EHS_A04)**
 * Customer shall add products in my shopping cart list then confirm again his or her orders to admin so that delivery process start.
 * The payment mode is Cash On Delivery (COD).
 
@@ -33,7 +33,7 @@ allows the plant to get a complete nutrient without using soil. Therefore, our p
 * Admin can delete any product from the system.
 * Admin can update product's information with latest information in the system.
 
-**Manage Customer & Orders (EHS_A06)** 
+**Manage Customer & Order (EHS_A06)** 
 * Admin can manage all the customers and orders in the system.  
 
 **5.0 Non-Functional Requirements**  
