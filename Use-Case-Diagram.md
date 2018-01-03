@@ -1,1 +1,1 @@
-![](https://github.com/STIW2024/E-Hydrophonics-System/blob/244777/Use_Case_Diagram.jpg)
+![](https://github.com/STIW2024/E-Hydrophonics-System/blob/244777/E-Hydroponics%20System/Use_Case_Diagram.jpg)
