@@ -1,1 +1,1 @@
-[Use Case Specification](https://github.com/STIW2024/E-Hydrophonics-System/blob/244777/Use_Case_Specification.pdf)
+[Please click here to view Use Case Specification](https://github.com/STIW2024/E-Hydrophonics-System/blob/244777/Use_Case_Specification.pdf)
