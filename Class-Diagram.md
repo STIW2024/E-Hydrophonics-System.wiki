@@ -1,0 +1,1 @@
+![](https://github.com/STIW2024/E-Hydrophonics-System/blob/244777/Class_Diagram.jpg)
