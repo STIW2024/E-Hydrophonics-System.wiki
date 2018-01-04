@@ -1,1 +1,1 @@
-[Click here to view User Manual]()
+[Please click here to view User Manual]()
