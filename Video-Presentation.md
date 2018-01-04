@@ -1,1 +1,1 @@
-[Click here to view Video Presentation]()
+[Please click here to view Video Presentation]()
